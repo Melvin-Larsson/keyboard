@@ -1,6 +1,6 @@
 {
   "board": {
-    "active_layer": 0,
+    "active_layer": 2,
     "active_layer_preset": "",
     "auto_track_width": true,
     "hidden_netclasses": [
@@ -9,7 +9,7 @@
     "hidden_nets": [
       "",
       "caps",
-      "GND",
+      "row3",
       "Net-(AE1-PCB_Trace)",
       "STAT1",
       "Net-(D83-A)",
@@ -18,12 +18,13 @@
       "Net-(C34-Pad1)",
       "ISET2",
       "/BMS/Fuel gauge/PCKP",
+      "row2",
       "/BMS/Fuel gauge/DIS",
       "Net-(P1-CC1)",
       "+3.3V",
       "Net-(D84-A)",
-      "SDA",
       "Net-(Q1-S)",
+      "SCL",
       "col10",
       "col11",
       "col12",
@@ -38,6 +39,7 @@
       "col9",
       "Net-(U2-DEC1)",
       "Net-(D82-A)",
+      "BAT+",
       "VBUS",
       "Net-(P1-CC2)",
       "USBPG_N",
@@ -53,8 +55,6 @@
       "unconnected-(P1-SBU2-PadB8)",
       "Net-(P1-SHIELD)",
       "row1",
-      "row2",
-      "row3",
       "row4",
       "row5",
       "unconnected-(SW2-Pad1)",
@@ -62,8 +62,8 @@
       "unconnected-(SW2-Pad4)",
       "unconnected-(SW2-Pad5)",
       "unconnected-(SW2-Pad6)",
-      "BAT+",
       "Net-(Q1-D)",
+      "SDA",
       "STAT2",
       "Net-(U4-L2)",
       "Net-(U4-L1)",
@@ -77,7 +77,6 @@
       "col7",
       "col8",
       "col1",
-      "SCL",
       "Net-(U2-DECUSB)",
       "/D-",
       "/D+",
@@ -139,7 +138,7 @@
       "conflict_shadows",
       "shapes"
     ],
-    "visible_layers": "ffffffff_ffffffff_fffffff5_ffffffff",
+    "visible_layers": "ffffffff_ffffffff_ffffff75_ffffffff",
     "zone_display_mode": 0
   },
   "git": {

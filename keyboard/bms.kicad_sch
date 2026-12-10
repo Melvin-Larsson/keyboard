@@ -1772,11 +1772,27 @@
 		)
 		(uuid "7c666dde-20bd-47e4-8252-5162090693ca")
 	)
+	(text "Use VBUS here because ISET2 doesn't matter\n when we are not charging.\nAnd if we connect 3.3V we are kinda\n wasting a bit of energy"
+		(exclude_from_sim no)
+		(at 37.592 178.816 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "e66951de-9523-44a5-ac26-9a6280505d90")
+	)
 	(junction
 		(at 93.98 166.37)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1bef3406-8f69-4ee6-ab49-79d6f685d5b4")
+	)
+	(junction
+		(at 165.1 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "233decc1-6810-4c18-8b6d-a93e606396ad")
 	)
 	(junction
 		(at 93.98 151.13)
@@ -1831,6 +1847,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7912b5f5-c76e-408d-96e0-3d6223536fbd")
+	)
+	(junction
+		(at 203.2 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "891fd988-74c6-444a-8395-7bb865c143f9")
 	)
 	(junction
 		(at 87.63 186.69)
@@ -1897,6 +1919,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ebd7a3ac-3d0e-4cc3-b5b6-b1e00c6407ea")
+	)
+	(junction
+		(at 203.2 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ecbd8c47-1a37-4851-90e8-aff780382dc3")
 	)
 	(no_connect
 		(at 115.57 63.5)
@@ -2022,6 +2050,16 @@
 	)
 	(wire
 		(pts
+			(xy 176.53 99.06) (xy 176.53 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17f85725-1575-4e28-8aa6-97d7f64d8418")
+	)
+	(wire
+		(pts
 			(xy 177.8 63.5) (xy 185.42 63.5)
 		)
 		(stroke
@@ -2059,6 +2097,16 @@
 			(type default)
 		)
 		(uuid "2d225b80-04c1-4cde-bb1c-eb7118fa6417")
+	)
+	(wire
+		(pts
+			(xy 165.1 91.44) (xy 176.53 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2de9bda0-5c64-4347-8acf-9015d29eec55")
 	)
 	(wire
 		(pts
@@ -2122,6 +2170,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 83.82) (xy 196.85 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3eef0755-368a-41a7-a321-aa2c70d0dffa")
+	)
+	(wire
+		(pts
 			(xy 168.91 63.5) (xy 177.8 63.5)
 		)
 		(stroke
@@ -2132,6 +2190,16 @@
 	)
 	(wire
 		(pts
+			(xy 213.36 83.82) (xy 203.2 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44d024e3-5500-4001-826d-6d16d19b2d31")
+	)
+	(wire
+		(pts
 			(xy 29.21 111.76) (xy 35.56 111.76)
 		)
 		(stroke
@@ -2139,16 +2207,6 @@
 			(type default)
 		)
 		(uuid "4697ca63-46e3-4c7c-961b-b88fd3f8b575")
-	)
-	(wire
-		(pts
-			(xy 180.34 93.98) (xy 176.53 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "46b1fab6-ec97-4f4b-8520-82e403dd79cb")
 	)
 	(wire
 		(pts
@@ -2212,6 +2270,16 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 86.36) (xy 203.2 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "573807ce-2e77-42a1-895f-00891fc5bc57")
+	)
+	(wire
+		(pts
 			(xy 24.13 135.89) (xy 26.67 135.89)
 		)
 		(stroke
@@ -2252,16 +2320,6 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 93.98) (xy 176.53 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6dc04a59-43a1-46c7-8658-dbba9332743d")
-	)
-	(wire
-		(pts
 			(xy 77.47 166.37) (xy 93.98 166.37)
 		)
 		(stroke
@@ -2299,6 +2357,16 @@
 			(type default)
 		)
 		(uuid "80aea99c-30cf-4b6c-b1cd-b790f8d8954b")
+	)
+	(wire
+		(pts
+			(xy 190.5 87.63) (xy 190.5 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80e5c91e-81af-4f99-9c82-8c3cad9c8f98")
 	)
 	(wire
 		(pts
@@ -2372,6 +2440,16 @@
 	)
 	(wire
 		(pts
+			(xy 176.53 91.44) (xy 176.53 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a74088a8-77c9-48b3-956d-7a508a6efc11")
+	)
+	(wire
+		(pts
 			(xy 77.47 184.15) (xy 77.47 186.69)
 		)
 		(stroke
@@ -2409,6 +2487,16 @@
 			(type default)
 		)
 		(uuid "ab006818-b2ba-450e-916a-a2e0a73c2603")
+	)
+	(wire
+		(pts
+			(xy 213.36 81.28) (xy 213.36 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abdb1163-72eb-45a0-9d8c-cffe96aefbdb")
 	)
 	(wire
 		(pts
@@ -2452,6 +2540,16 @@
 	)
 	(wire
 		(pts
+			(xy 180.34 87.63) (xy 180.34 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c11c2dc3-b907-4b02-bd61-55b9647f2cdb")
+	)
+	(wire
+		(pts
 			(xy 189.23 76.2) (xy 203.2 76.2)
 		)
 		(stroke
@@ -2469,6 +2567,16 @@
 			(type default)
 		)
 		(uuid "ce69413f-a8e0-412b-847c-fbce09f4ac9c")
+	)
+	(wire
+		(pts
+			(xy 165.1 101.6) (xy 176.53 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d344726e-77e5-4343-91ff-288e0f503b1a")
 	)
 	(wire
 		(pts
@@ -2512,7 +2620,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 81.28) (xy 156.21 81.28)
+			(xy 180.34 81.28) (xy 156.21 81.28)
 		)
 		(stroke
 			(width 0)
@@ -2532,13 +2640,13 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 83.82) (xy 196.85 83.82)
+			(xy 203.2 76.2) (xy 213.36 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e6117044-ae60-4e8c-bf9d-fab694d97c83")
+		(uuid "e5e51e10-9aa7-4fc5-8e25-e8f594834f66")
 	)
 	(wire
 		(pts
@@ -2639,6 +2747,16 @@
 			(type default)
 		)
 		(uuid "f9cd4b61-19a2-4d21-901d-fda1085d817f")
+	)
+	(wire
+		(pts
+			(xy 203.2 83.82) (xy 203.2 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fab47f71-37ee-4373-99a2-df5f4ccba2d9")
 	)
 	(label "TMR"
 		(at 29.21 111.76 0)
@@ -3411,7 +3529,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 203.2 81.28 0)
+		(at 203.2 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3422,7 +3540,7 @@
 		(fields_autoplaced yes)
 		(uuid "2baf7864-6afe-44bd-ad2e-dbe0b0d6ee06")
 		(property "Reference" "#PWR027"
-			(at 203.2 87.63 0)
+			(at 203.2 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3433,7 +3551,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 203.2 86.36 0)
+			(at 203.2 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3443,7 +3561,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 203.2 81.28 0)
+			(at 203.2 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3454,7 +3572,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 203.2 81.28 0)
+			(at 203.2 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3465,7 +3583,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 203.2 81.28 0)
+			(at 203.2 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3568,6 +3686,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 213.36 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3d0808ed-1d2a-467d-8713-6d73e3fe4020")
+		(property "Reference" "C22"
+			(at 215.9 77.4699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "33μf"
+			(at 215.9 80.0099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
+			(at 213.36 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 213.36 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 213.36 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b73bcea7-ffda-4999-9538-ee9a8189a84f")
+		)
+		(pin "1"
+			(uuid "0d5f803f-c998-4609-ab23-d63942a389d4")
+		)
+		(instances
+			(project "keyboard"
+				(path "/bccac583-f91a-4dba-a5b2-5acc3b1b8fe7/a82891c3-f14a-4751-870c-722f7c56f2dd"
+					(reference "C22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 77.47 114.3 0)
 		(unit 1)
@@ -3644,6 +3844,88 @@
 			(project "keyboard"
 				(path "/bccac583-f91a-4dba-a5b2-5acc3b1b8fe7/a82891c3-f14a-4751-870c-722f7c56f2dd"
 					(reference "R15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 176.53 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4cae8264-e37f-4592-a5a9-a95c253d2ef3")
+		(property "Reference" "C23"
+			(at 179.07 95.2499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nf"
+			(at 179.07 97.7899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+			(at 176.53 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 176.53 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "31ccd97a-0ccb-475d-9858-bfcb8e733759")
+		)
+		(pin "1"
+			(uuid "745ee07b-61cc-4506-bc9b-74bba9f5ec15")
+		)
+		(instances
+			(project "keyboard"
+				(path "/bccac583-f91a-4dba-a5b2-5acc3b1b8fe7/a82891c3-f14a-4751-870c-722f7c56f2dd"
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -3887,7 +4169,7 @@
 	)
 	(symbol
 		(lib_id "Device:Thermistor")
-		(at 180.34 88.9 0)
+		(at 185.42 87.63 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3898,29 +4180,27 @@
 		(fields_autoplaced yes)
 		(uuid "5c4d8e3a-ff20-43c2-bd99-a1f279095140")
 		(property "Reference" "TH1"
-			(at 184.15 87.6299 0)
+			(at 185.42 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "Thermistor"
-			(at 184.15 90.1699 0)
+			(at 185.42 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "footprints:solder_pads"
-			(at 180.34 88.9 0)
+			(at 185.42 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3931,7 +4211,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 180.34 88.9 0)
+			(at 185.42 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3942,7 +4222,7 @@
 			)
 		)
 		(property "Description" "Temperature dependent resistor"
-			(at 180.34 88.9 0)
+			(at 185.42 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
