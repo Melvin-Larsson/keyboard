@@ -1,0 +1,6 @@
+board:
+  name: nrf52833
+  full_name: Custom nRF52833 board
+  vendor: custom
+  socs:
+    - name: nrf52833

@@ -1,0 +1,9 @@
+[submodule "firmware/lib/zephyr"]
+	path = firmware/lib/zephyr
+	url = https://github.com/zephyrproject-rtos/zephyr.git
+[submodule "firmware/lib/hal_nordic"]
+	path = firmware/lib/hal_nordic
+	url = https://github.com/zephyrproject-rtos/hal_nordic
+[submodule "firmware/lib/cmsis_6"]
+	path = firmware/lib/cmsis_6
+	url = https://github.com/ARM-software/CMSIS_6.git

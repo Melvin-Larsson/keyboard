@@ -6,3 +6,6 @@ keyboard/_restore_backup*
 keyboard/keyboard-backups
 gerbers.zip
 *.lck
+/firmware/build
+/firmware/.cache
+/firmware/venv
