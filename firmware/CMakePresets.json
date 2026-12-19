@@ -1,0 +1,22 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "keyboard",
+      "displayName": "Arduino Nano 33 BLE",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build-nano33ble",
+      "cacheVariables": {
+        "BOARD": "nrf52833",
+        "ZEPHYR_TOOLCHAIN_VARIANT": "gnuarmemb",
+        "GNUARMEMB_TOOLCHAIN_PATH": "/usr/share/arm-gnu-toolchain-14.3.rel1-x86_64-arm-none-eabi"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "keyboard",
+      "configurePreset": "keyboard"
+    }
+  ]
+}
