@@ -20,10 +20,6 @@ void init()
     gpio_pin_configure_dt(&caps_pin, GPIO_OUTPUT_HIGH);
     gpio_pin_set_dt(&caps_pin, 1);
 
-    k_msleep(1000);
-    gpio_pin_set_dt(&caps_pin, 0);
-    k_msleep(1000);
-
     // This will confirm the current image, which should ideally be done last in init
 	dfu_init();
 }
@@ -48,9 +44,9 @@ int main(void)
         }
 
         gpio_pin_set_dt(&caps_pin, 0);
-        k_msleep(200);
+        k_msleep(1000);
         gpio_pin_set_dt(&caps_pin, 1);
-        k_msleep(200);
+        k_msleep(1000);
         // gpio_pin_set_dt(&caps_pin, 0);
         // k_msleep(100);
         // gpio_pin_set_dt(&caps_pin, 1);

@@ -1,0 +1,9 @@
+menu "Keyboard options"
+
+config CONFIRM_UPLOAD
+	default n
+    bool "Option to confirm image at boot. This will make the flashed software persistent"
+
+endmenu
+
+source "Kconfig.zephyr"

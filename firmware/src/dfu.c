@@ -299,5 +299,9 @@ int dfu_init()
 		}
 	}
 
+#ifdef CONFIG_CONFIRM_UPLOAD
     boot_write_img_confirmed();
+#endif
+
+    return 0;
 }
