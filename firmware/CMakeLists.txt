@@ -11,6 +11,7 @@ list(APPEND BOARD_ROOT
 list(APPEND ZEPHYR_MODULES
     ${CMAKE_CURRENT_SOURCE_DIR}/lib/hal_nordic
     ${CMAKE_CURRENT_SOURCE_DIR}/lib/cmsis_6
+    ${CMAKE_CURRENT_SOURCE_DIR}/lib/mcuboot
 )
 
 find_package(Zephyr REQUIRED HINTS $ENV{ZEPHYR_BASE})

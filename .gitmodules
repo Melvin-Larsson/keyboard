@@ -7,3 +7,6 @@
 [submodule "firmware/lib/cmsis_6"]
 	path = firmware/lib/cmsis_6
 	url = https://github.com/ARM-software/CMSIS_6.git
+[submodule "firmware/lib/mcuboot"]
+	path = firmware/lib/mcuboot
+	url = git@github.com:mcu-tools/mcuboot.git
