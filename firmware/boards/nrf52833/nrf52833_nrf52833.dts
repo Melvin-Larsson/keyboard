@@ -293,3 +293,7 @@ zephyr_udc0: &usbd {
         label = "CDC_ACM_0";
     };
 };
+
+&uicr {
+    nfct-pins-as-gpios;
+};
