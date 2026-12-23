@@ -1,0 +1,5 @@
+build:
+  cmake: drivers/gpio/sn74hc595
+  kconfig: drivers/gpio/sn74hc595/Kconfig
+  settings:
+    dts_root: .

@@ -1,0 +1,6 @@
+config SN74HC595
+    bool "SN74HC595 shift register"
+    default n
+    select GPIO
+    help 
+        Enable driver for the SN74HC595 shift register

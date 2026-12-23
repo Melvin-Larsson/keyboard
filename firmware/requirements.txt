@@ -2,3 +2,7 @@ pyelftools
 pyyaml
 jsonschema
 packaging
+cryptography
+intelhex
+cbor2
+click

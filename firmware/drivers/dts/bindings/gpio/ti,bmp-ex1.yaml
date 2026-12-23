@@ -1,0 +1,32 @@
+description: sn74hc595 shift register 
+
+compatible: "ti,sn74hc595"
+
+include: [gpio-controller.yaml]
+
+gpio-cells:
+  - pin
+  - flags
+
+properties:
+  ser-gpios:
+    type: phandle-array
+    required: true
+
+  srclk-gpios:
+    type: phandle-array
+    required: true
+
+  rclk-gpios:
+    type: phandle-array
+    required: true
+
+  "#gpio-cells":
+    type: int
+    required: true
+    const: 2
+
+  ngpios:
+    type: int
+    required: true
+    description: Number of GPIO outputs
