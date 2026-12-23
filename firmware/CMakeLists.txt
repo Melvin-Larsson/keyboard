@@ -15,6 +15,8 @@ list(APPEND ZEPHYR_MODULES
     ${CMAKE_CURRENT_SOURCE_DIR}/drivers
 )
 
+set(DTC_OVERLAY_FILE "${CMAKE_CURRENT_SOURCE_DIR}/app.overlay")
+
 find_package(Zephyr REQUIRED HINTS $ENV{ZEPHYR_BASE})
 
 # Must be placed after find_package(Zephyr) otherwise the toolcahin will not be properly identified
